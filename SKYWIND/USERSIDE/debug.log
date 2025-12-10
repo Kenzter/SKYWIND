@@ -1,0 +1,382 @@
+2025-12-06 10:31:01 - Request started
+Raw input: {"name":"Kenzter","email":"geo@gmail.com","contact":"091648287329","service":"Aircon Cleaning","units":"1","aircontype":"Window Type","date_time":"2025-12-16 13:30","note":""}
+Decoded data: Array
+(
+    [name] => Kenzter
+    [email] => geo@gmail.com
+    [contact] => 091648287329
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Window Type
+    [date_time] => 2025-12-16 13:30
+    [note] => 
+)
+
+Converted datetime: 2025-12-16 13:30:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 10:38:33 - Request started
+Raw input: {"name":"boss","email":"geo@gmail.com","contact":"097567345534","service":"Aircon Cleaning","units":"1","aircontype":"Split Type","date_time":"2025-12-09 03:00","note":""}
+Decoded data: Array
+(
+    [name] => boss
+    [email] => geo@gmail.com
+    [contact] => 097567345534
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-09 03:00
+    [note] => 
+)
+
+Converted datetime: 2025-12-09 03:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 10:40:12 - Request started
+Raw input: {"name":"ge","email":"geo@gmail.com","contact":"097567345534","service":"Installation","units":"1","aircontype":"Split Type","date_time":"2025-12-06 07:30","note":""}
+Decoded data: Array
+(
+    [name] => ge
+    [email] => geo@gmail.com
+    [contact] => 097567345534
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-06 07:30
+    [note] => 
+)
+
+Converted datetime: 2025-12-06 07:30:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 10:48:06 - Request started
+Raw input: {"name":"Kenzter","email":"geokenzter27@gmail.com","contact":"097567345534","service":"Installation","units":"1","aircontype":"Window Type","date_time":"2025-12-06 10:30","note":""}
+Decoded data: Array
+(
+    [name] => Kenzter
+    [email] => geokenzter27@gmail.com
+    [contact] => 097567345534
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Window Type
+    [date_time] => 2025-12-06 10:30
+    [note] => 
+)
+
+Converted datetime: 2025-12-06 10:30:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 10:48:33 - Request started
+Raw input: {"name":"Geo's Team","email":"geokenzter.gutierrez@tup.edu.ph","contact":"091648287329","service":"Installation","units":"1","aircontype":"Split Type","date_time":"2025-12-06 12:00","note":""}
+Decoded data: Array
+(
+    [name] => Geo's Team
+    [email] => geokenzter.gutierrez@tup.edu.ph
+    [contact] => 091648287329
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-06 12:00
+    [note] => 
+)
+
+Converted datetime: 2025-12-06 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:14:53 - Request started
+Raw input: {"name":"Geo's Team","email":"geokenzter27@gmail.com","contact":"097567345534","service":"Dismantle","units":"1","aircontype":"Split Type","date_time":"2025-12-06 15:30","note":""}
+Decoded data: Array
+(
+    [name] => Geo's Team
+    [email] => geokenzter27@gmail.com
+    [contact] => 097567345534
+    [service] => Dismantle
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-06 15:30
+    [note] => 
+)
+
+Converted datetime: 2025-12-06 15:30:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:21:15 - Request started
+Raw input: {"name":"Geo's Team","email":"geokenzter.gutierrez@tup.edu.ph","contact":"097567345534","service":"Dismantle","units":"1","aircontype":"Split Type","date_time":"2025-12-07 15:00","note":""}
+Decoded data: Array
+(
+    [name] => Geo's Team
+    [email] => geokenzter.gutierrez@tup.edu.ph
+    [contact] => 097567345534
+    [service] => Dismantle
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-07 15:00
+    [note] => 
+)
+
+Converted datetime: 2025-12-07 15:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:24:03 - Request started
+Raw input: {"name":"Geo's Team","email":"geokenzter.gutierrez@tup.edu.ph","contact":"097567345534","service":"Installation","units":"1","aircontype":"Cassette Type","date_time":"2025-12-18 12:00","note":""}
+Decoded data: Array
+(
+    [name] => Geo's Team
+    [email] => geokenzter.gutierrez@tup.edu.ph
+    [contact] => 097567345534
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Cassette Type
+    [date_time] => 2025-12-18 12:00
+    [note] => 
+)
+
+Converted datetime: 2025-12-18 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:34:01 - Request started
+Raw input: {"name":"MC TOPIC 4.2","email":"geo@gmail.com","contact":"78","service":"Installation","units":"1","aircontype":"Split Type","date_time":"2025-12-25 11:30 AM","note":""}
+Decoded data: Array
+(
+    [name] => MC TOPIC 4.2
+    [email] => geo@gmail.com
+    [contact] => 78
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-25 11:30 AM
+    [note] => 
+)
+
+Converted datetime: 2025-12-25 11:30:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:34:42 - Request started
+Raw input: {"name":"Geo's Team","email":"geo@gmail.com","contact":"78","service":"Repair","units":"1","aircontype":"Cassette Type","date_time":"2025-12-25 3:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => Geo's Team
+    [email] => geo@gmail.com
+    [contact] => 78
+    [service] => Repair
+    [units] => 1
+    [aircontype] => Cassette Type
+    [date_time] => 2025-12-25 3:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-25 15:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:51:47 - Request started
+Raw input: {"name":"idol g","email":"idol@gmail.com","contact":"0918346723283","service":"Installation","units":"1","aircontype":"Cassette Type","date_time":"2025-12-31 9:00 AM","note":"pakibilisan naman para malupit kayo"}
+Decoded data: Array
+(
+    [name] => idol g
+    [email] => idol@gmail.com
+    [contact] => 0918346723283
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Cassette Type
+    [date_time] => 2025-12-31 9:00 AM
+    [note] => pakibilisan naman para malupit kayo
+)
+
+Converted datetime: 2025-12-31 09:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 11:52:52 - Request started
+Raw input: {"name":"Geo's Team","email":"geo@gmail.com","contact":"78","service":"Installation","units":"1","aircontype":"Split Type","date_time":"2025-12-26 12:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => Geo's Team
+    [email] => geo@gmail.com
+    [contact] => 78
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-26 12:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-26 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 12:03:14 - Request started
+Raw input: {"name":"Kenzter","email":"geo@gmail.com","contact":"097567345534","service":"Repair","units":"1","aircontype":"Split Type","date_time":"2025-12-23 12:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => Kenzter
+    [email] => geo@gmail.com
+    [contact] => 097567345534
+    [service] => Repair
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-23 12:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-23 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 15:40:29 - Request started
+Raw input: {"name":"Kenzter","email":"geo@gmail.com","contact":"091648287329","service":"Repair","units":"1","aircontype":"Split Type","date_time":"2025-12-08 12:00 PM","note":"PAKIBILIS HA"}
+Decoded data: Array
+(
+    [name] => Kenzter
+    [email] => geo@gmail.com
+    [contact] => 091648287329
+    [service] => Repair
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-08 12:00 PM
+    [note] => PAKIBILIS HA
+)
+
+Converted datetime: 2025-12-08 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 16:10:03 - Request started
+Raw input: {"name":"geo","email":"geo@gmail.com","contact":"097567345534","address":"2646-A, M Hizon St, Sta Cruz, Manila","service":"Aircon Cleaning","units":"1","aircontype":"Split Type","date_time":"2025-12-10 12:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => geo
+    [email] => geo@gmail.com
+    [contact] => 097567345534
+    [address] => 2646-A, M Hizon St, Sta Cruz, Manila
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-10 12:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-10 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 16:20:14 - Request started
+Raw input: {"name":"Kenzter","email":"geo@gmail.com","contact":"78","address":"2646-A, M Hizon St, Sta Cruz, Manila","service":"Aircon Cleaning","units":"1","aircontype":"Cassette Type","date_time":"2025-12-16 12:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => Kenzter
+    [email] => geo@gmail.com
+    [contact] => 78
+    [address] => 2646-A, M Hizon St, Sta Cruz, Manila
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Cassette Type
+    [date_time] => 2025-12-16 12:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-16 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-06 16:33:34 - Request started
+Raw input: {"name":"Kenzter","email":"geokenzter27@gmail.com","contact":"091648287329","address":"2646-A, M Hizon St, Sta Cruz, Manila","service":"Installation","units":"1","aircontype":"Window Type","date_time":"2025-12-18 12:00 PM","note":"please make it quickie, tabi kami ng 7 eleven dawasfdsfawesrtgfaesdgf"}
+Decoded data: Array
+(
+    [name] => Kenzter
+    [email] => geokenzter27@gmail.com
+    [contact] => 091648287329
+    [address] => 2646-A, M Hizon St, Sta Cruz, Manila
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Window Type
+    [date_time] => 2025-12-18 12:00 PM
+    [note] => please make it quickie, tabi kami ng 7 eleven dawasfdsfawesrtgfaesdgf
+)
+
+Converted datetime: 2025-12-18 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-08 09:59:18 - Request started
+Raw input: {"name":"Geo Kenzter Gutierrez","email":"geokenzter27@gmail.com","contact":"09164828732","address":"2646-A, M Hizon St, Sta Cruz, Manila","service":"Aircon Cleaning","units":"2","aircontype":"Cassette Type","date_time":"2025-12-09 12:00 PM","note":"PAKIBILISAN IDOL PARA MALUPIT KA"}
+Decoded data: Array
+(
+    [name] => Geo Kenzter Gutierrez
+    [email] => geokenzter27@gmail.com
+    [contact] => 09164828732
+    [address] => 2646-A, M Hizon St, Sta Cruz, Manila
+    [service] => Aircon Cleaning
+    [units] => 2
+    [aircontype] => Cassette Type
+    [date_time] => 2025-12-09 12:00 PM
+    [note] => PAKIBILISAN IDOL PARA MALUPIT KA
+)
+
+Converted datetime: 2025-12-09 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-10 12:26:10 - Request started
+Raw input: {"name":"Geo Kenzter Gutierrez","email":"geokenzter27@gmail.com","contact":"09163732482","address":"2646 Manuel Hizon St","service":"Aircon Cleaning","units":"1","aircontype":"Window Type","date_time":"2025-12-11 12:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => Geo Kenzter Gutierrez
+    [email] => geokenzter27@gmail.com
+    [contact] => 09163732482
+    [address] => 2646 Manuel Hizon St
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Window Type
+    [date_time] => 2025-12-11 12:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-11 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-10 14:19:06 - Request started
+Raw input: {"name":"Geo Kenzter Gutierrez","email":"geokenzter27@gmail.com","contact":"09163732482","address":"2646 Manuel Hizon St","service":"Aircon Cleaning","units":"1","aircontype":"Split Type","date_time":"2025-12-11 10:30 AM","note":""}
+Decoded data: Array
+(
+    [name] => Geo Kenzter Gutierrez
+    [email] => geokenzter27@gmail.com
+    [contact] => 09163732482
+    [address] => 2646 Manuel Hizon St
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-11 10:30 AM
+    [note] => 
+)
+
+Converted datetime: 2025-12-11 10:30:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-10 14:21:38 - Request started
+Raw input: {"name":"Geo Kenzter Gutierrez","email":"geokenzter27@gmail.com","contact":"09163732482","address":"2646 Manuel Hizon St","service":"Aircon Cleaning","units":"1","aircontype":"Window Type","date_time":"2025-12-17 12:00 PM","note":""}
+Decoded data: Array
+(
+    [name] => Geo Kenzter Gutierrez
+    [email] => geokenzter27@gmail.com
+    [contact] => 09163732482
+    [address] => 2646 Manuel Hizon St
+    [service] => Aircon Cleaning
+    [units] => 1
+    [aircontype] => Window Type
+    [date_time] => 2025-12-17 12:00 PM
+    [note] => 
+)
+
+Converted datetime: 2025-12-17 12:00:00
+Insert result: SUCCESS
+Rows affected: 1
+2025-12-10 14:33:29 - Request started
+Raw input: {"name":"Geoffrey Gutierrez","email":"geokenzter27@gmail.com","contact":"09269055430","address":"2646 Manuel Hizon St","service":"Installation","units":"1","aircontype":"Split Type","date_time":"2025-12-12 9:30 AM","note":""}
+Decoded data: Array
+(
+    [name] => Geoffrey Gutierrez
+    [email] => geokenzter27@gmail.com
+    [contact] => 09269055430
+    [address] => 2646 Manuel Hizon St
+    [service] => Installation
+    [units] => 1
+    [aircontype] => Split Type
+    [date_time] => 2025-12-12 9:30 AM
+    [note] => 
+)
+
+Converted datetime: 2025-12-12 09:30:00
+Insert result: SUCCESS
+Rows affected: 1
